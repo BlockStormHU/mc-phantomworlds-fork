@@ -32,10 +32,17 @@ settings.
 
 ## 🔧 What this fork changes
 
-- `master`: CI builds and a release workflow, plus a dependency fix so the project builds again. No plugin code
-  changes.
-- A fix for creating worlds on 1.8 servers is on branch `fix/carbon-1.8`
-  ([PR #2](https://github.com/BlockStormHU/mc-phantomworlds-fork/pull/2)) and is not in `master` yet.
+This fork modifies the original project. Both changes are on `master` (2026-11-19) and in every release since
+[`v2.2.0-bs.1`](https://github.com/BlockStormHU/mc-phantomworlds-fork/releases/tag/v2.2.0-bs.1):
+
+- 🛠️ **Plugin code:** creating worlds and loading managed worlds at startup work on 1.8 servers. 1.8 has no
+  `World.Environment.CUSTOM`, so the environment is compared by name instead
+  ([PR #2](https://github.com/BlockStormHU/mc-phantomworlds-fork/pull/2)).
+- ⚙️ **Build:** CI builds every commit, a release workflow, Dependabot, and a dependency fix so the project builds
+  again ([PR #1](https://github.com/BlockStormHU/mc-phantomworlds-fork/pull/1)).
+
+The full difference from upstream:
+[TheNewEconomy/PhantomWorlds `master` compared with this fork](https://github.com/TheNewEconomy/PhantomWorlds/compare/master...BlockStormHU:mc-phantomworlds-fork:master).
 
 ## 📖 Documentation
 
